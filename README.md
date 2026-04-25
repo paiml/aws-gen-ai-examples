@@ -1,5 +1,9 @@
 # aws-gen-ai-examples
 
+<p align="center">
+  <img src="assets/hero.svg" alt="aws-gen-ai-examples — Course 1 companion: hello → hello-bedrock → bedrock-analytics → fibonacci-lambda" width="100%"/>
+</p>
+
 [![CI](https://github.com/paiml/aws-gen-ai-examples/actions/workflows/ci.yml/badge.svg)](https://github.com/paiml/aws-gen-ai-examples/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#license)
 [![Coverage](https://img.shields.io/badge/lib_coverage-100%25-brightgreen.svg)](#install)
