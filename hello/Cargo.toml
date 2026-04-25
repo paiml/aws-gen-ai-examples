@@ -1,0 +1,13 @@
+[package]
+name = "hello"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Course 1, Module 1: minimal Rust hello-world demo."
+exclude = ["/.github", "/target"]
+
+[lints]
+workspace = true

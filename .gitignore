@@ -1,0 +1,12 @@
+/target
+Cargo.lock.bak
+*.log
+.aws-sam/
+
+# pmat local caches (project.toml is committed, caches are not)
+.pmat/context.db
+.pmat/context.db-shm
+.pmat/context.db-wal
+.pmat/context.idx/
+.pmat/deps-cache.json
+.pmat/metrics/

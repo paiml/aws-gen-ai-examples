@@ -1,0 +1,30 @@
+[package]
+name = "fibonacci-lambda"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Course 1: Rust Lambda fibonacci benchmark — companion to python-vs-rust demos."
+exclude = ["/.github", "/target"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+lambda_runtime = "0.13"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+tracing = { version = "0.1", features = ["log"] }
+tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt"] }
+
+[lints]
+workspace = true
+
+[package.metadata.lambda]
+tracing = "active"
+memory_size = 1024
+architecture = "arm64"
